@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-iraq-red: #ce1126;
+  --color-iraq-green: #007a3d;
+  --color-primary: #0f172a;
+  --color-accent: #3b82f6;
+  --color-secondary: #64748b;
+  --color-surface: #ffffff;
+  --color-background: #f8fafc;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-background text-slate-900 antialiased;
+    direction: rtl;
+  }
+}
+
+.bento-card {
+  @apply bg-white rounded-[2.5rem] border border-slate-200/60 shadow-xl shadow-slate-200/40 overflow-hidden transition-all hover:shadow-2xl hover:shadow-slate-200/60;
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-2xl border border-white/40 shadow-2xl shadow-slate-200/50;
+}
+
+.step-number {
+  @apply flex items-center justify-center w-10 h-10 rounded-2xl bg-slate-900 text-white font-black text-sm shadow-lg shadow-slate-900/20;
+}
+
+.math-font {
+  font-family: 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}

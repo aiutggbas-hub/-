@@ -1,0 +1,8 @@
+{
+  "name": "السچاچ - Al-Sajjaj AI",
+  "description": "النسخة النهائية من السچاچ AI - المساعد الذكي المتكامل للطالب العراقي. حلول فورية، غرف دردشة، ومراجعة وزارية شاملة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
